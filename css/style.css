@@ -1,0 +1,677 @@
+/*<<==========================
+## Global Styles ##
+===========================>*/
+* {
+    scroll-padding-top: 72px;
+}
+
+body {
+    font-family: var(--main-font);
+}
+
+
+:root {
+    --header-font: "Montserrat", sans-serif;
+    --main-font: "Poppins", sans-serif;
+    --main-color: #343434
+}
+
+ul li {
+    list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--header-font);
+    
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+}
+
+
+.custom-color {
+    color: var(--main-color);
+}
+
+/*<<==========================
+## Navbar Styles ##
+===========================>*/
+
+
+
+
+
+nav .nav-link {
+    color: white;
+}
+
+
+
+
+/*<<==========================
+## Home Section Styles ##
+===========================>*/
+
+
+.home-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/bg.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.home-section h1::after {
+    content: "";
+    animation: typing 10s ease-out infinite;
+}
+ 
+@keyframes typing {
+    0% {
+        content: "|";
+    }
+
+    1% {
+        content: "|";
+    }
+
+    2% {
+        content: "L|";
+    }
+
+    3% {
+        content: "L|";
+    }
+
+    4% {
+        content: "La|";
+    }
+
+    5% {
+        content: "La|";
+    }
+
+    6% {
+        content: "Lar|";
+    }
+
+    7% {
+        content: "Larr|";
+    }
+
+    8% {
+        content: "Larry|";
+    }
+
+    9% {
+        content: "Larry |";
+    }
+
+    10% {
+        content: "Larry D|";
+    }
+
+    11% {
+        content: "Larry Da|";
+    }
+
+    12% {
+        content: "Larry Dan|";
+    }
+
+    13% {
+        content: "Larry Dani|";
+    }
+
+    14% {
+        content: "Larry Danie|";
+    }
+
+    15% {
+        content: "Larry Danie|";
+    }
+
+    16% {
+        content: "Larry Daniel|";
+    }
+
+    17% {
+        content: "Larry Daniel|";
+    }
+
+    18% {
+        content: "Larry Daniels|";
+    }
+
+    19% {
+        content: "Larry Daniels|";
+    }
+
+    20% {
+        content: "Larry Daniels|";
+    }
+
+    21% {
+        content: "Larry Daniel|";
+    }
+
+    22% {
+        content: "Larry Daniel|";
+    }
+
+    23% {
+        content: "Larry Danie|";
+    }
+
+    24% {
+        content: "Larry Danie|";
+    }
+
+    25% {
+        content: "Larry Dani|";
+    }
+
+    26% {
+        content: "Larry Dani|";
+    }
+
+    27% {
+        content: "Larry Dan|";
+    }
+
+    28% {
+        content: "Larry Da|";
+    }
+
+    29% {
+        content: "Larry D|";
+    }
+
+    30% {
+        content: "Larry |";
+    }
+
+    31% {
+        content: "Larry|";
+    }
+
+    32% {
+        content: "Larr|";
+    }
+
+    33% {
+        content: "Lar|";
+    }
+
+    34% {
+        content: "La|";
+    }
+
+    35% {
+        content: "La|";
+    }
+
+    36% {
+        content: "L|";
+    }
+
+    37% {
+        content: "|";
+    }
+
+    38% {
+        content: "|";
+    }
+
+    39% {
+        content: "|";
+    }
+
+    40% {
+        content: "D|";
+    }
+
+    41% {
+        content: "De|";
+    }
+
+    42% {
+        content: "Dev|";
+    }
+
+    43% {
+        content: "Deve|";
+    }
+
+    44% {
+        content: "Deve|";
+    }
+
+    45% {
+        content: "Devel|";
+    }
+
+    46% {
+        content: "Develo|";
+    }
+
+    47% {
+        content: "Develo|";
+    }
+
+    48% {
+        content: "Develop|";
+    }
+
+    49% {
+        content: "Develop|";
+    }
+
+    50% {
+        content: "Develope|";
+    }
+
+    51% {
+        content: "Develope|";
+    }
+
+    52% {
+        content: "Developer|";
+    }
+
+    53% {
+        content: "Developer|";
+    }
+
+    54% {
+        content: "Developer|";
+    }
+
+    55% {
+        content: "Develope|";
+    }
+
+    56% {
+        content: "Develope|";
+    }
+
+    57% {
+        content: "Develop|";
+    }
+
+    58% {
+        content: "Develop|";
+    }
+
+    59% {
+        content: "Develo|";
+    }
+
+    60% {
+        content: "Develo|";
+    }
+
+    61% {
+        content: "Devel|";
+    }
+
+    62% {
+        content: "Deve|";
+    }
+
+    63% {
+        content: "Dev|";
+    }
+
+    64% {
+        content: "De|";
+    }
+
+    65% {
+        content: "De|";
+    }
+
+    66% {
+        content: "D|";
+    }
+
+    67% {
+        content: "|";
+    }
+
+    68% {
+        content: "|";
+    }
+
+    69% {
+        content: "|";
+    }
+
+    70% {
+        content: "D|";
+    }
+
+    71% {
+        content: "De|";
+    }
+
+    72% {
+        content: "Des|";
+    }
+
+    73% {
+        content: "Desi|";
+    }
+
+    74% {
+        content: "Desig|";
+    }
+
+    75% {
+        content: "Desig|";
+    }
+
+    76% {
+        content: "Design|";
+    }
+
+    77% {
+        content: "Designe|";
+    }
+
+    78% {
+        content: "Designe|";
+    }
+
+    79% {
+        content: "Designer|";
+    }
+
+    80% {
+        content: "Designer|";
+    }
+
+    81% {
+        content: "Designer|";
+    }
+
+    82% {
+        content: "Designe|";
+    }
+
+    83% {
+        content: "Designe|";
+    }
+
+    84% {
+        content: "Design|";
+    }
+
+    85% {
+        content: "Design|";
+    }
+
+    86% {
+        content: "Desig|";
+    }
+
+    87% {
+        content: "Desi|";
+    }
+
+    88% {
+        content: "Des|";
+    }
+
+    89% {
+        content: "De|";
+    }
+
+    90% {
+        content: "D|";
+    }
+
+    91% {
+        content: "|";
+    }
+
+    92% {
+        content: "|";
+    }
+
+    93% {
+        content: "|";
+    }
+
+    94% {
+        content: "|";
+    }
+
+    95% {
+        content: "|";
+    }
+}
+
+/*<<==========================
+## About Section Styles ##
+===========================>*/
+.inar{
+    background-image: linear-gradient(rgba(0,0,0,0.5) ,rgba(0,0,0,0.5)) , url(../images/dots.png);
+    background: repeat;
+
+    
+}
+.inar img{
+    width: 90%;
+    height: 90%;
+}
+/*<<==========================
+## Service Section Styles ##
+===========================>*/
+
+.icon-services{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #f7f7f7;
+    transition: all 0.5s;
+}
+.icon-services i{
+    transform: translatey(20px);
+    transition: all 0.5s;
+}
+.inner-eee:hover .icon-services i{
+    color: white;
+}
+.inner-eee:hover .icon-services{
+    background-color: var(--main-color);
+}
+
+
+
+/*<<==========================
+## Client Section Styles ##
+===========================>*/
+
+.carousel-indicators [data-bs-target] {
+    width: 25px;
+    height: 10px;
+    background-color: var(--main-color);
+    border: unset;
+    border-radius: 20px;
+    transition: 0.5s all;
+}
+
+.carousel-indicators .active {
+    width: 40px;
+}
+
+/*<<==========================
+## Portfolio Section Styles ##
+===========================>*/
+
+
+.nav-pills .nav-link.active {
+    color: black;
+    background-color: rgb(248 249 250);
+}
+
+.nav-pills .nav-link {
+    
+    border-bottom: 2px solid black;
+    border-radius: 0%;
+    font-size: 15px;
+    color: black;
+    font-size:large;
+    
+}
+.nav-pills .nav-link:hover{
+    border: black;
+
+}
+.portfolio-section .layer {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    background-color: #f7f7f7;
+    opacity: 0;
+    transition: all 1s;
+}
+.portfolio-section .layer:hover{
+    opacity: 1;
+}
+
+
+
+
+ /* *************************************************** */
+
+#carouselExampleIndicators .carousel-indicators button{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.carousel-inner img{
+    width: 100px;
+}
+    
+
+/* *************************************************** */
+.nan{
+    
+    background-position: center;
+    background-size: cover;
+    
+    
+}
+.nan-itam{
+    width: 80%;
+    margin: auto;
+    padding-top: 100px;
+}
+
+.nan i{
+    text-align: center;
+    width: 100%;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+/* ****************************** */
+
+.lyar-blog{
+    background-color: white;
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+    opacity: 0;
+    transition: all 1s ;
+}
+.blog-section .card :hover .lyar-blog{
+    opacity: 1;
+    transform: rotatey(360deg);
+}
+
+
+.lyar-blog a{
+    margin: 10px;
+    width: 40px;
+    height: 40px;
+    border: solid 1px black;
+    border-radius: 50%;
+    background-color: rgb(13, 13, 14);
+}
+.lyar-blog a i{
+    color: white;
+}
+.lyar-blog a:hover{
+    background-color: white;
+}
+.lyar-blog a i:hover{
+    color: black;
+}
+/*<<==========================
+## Contact Section Styles ##
+===========================>*/
+
+.contact-section form button {
+    background-color: var(--main-color);
+    color: white;
+    font-size: 14px;
+}
+
+.contact-section form button:hover {
+    background-color: white;
+    color: black;
+}
+
+.contact-section .form-control {
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    outline: none;
+    border-radius: 2px;
+}
+
+.contact-section .form-control:focus {
+    box-shadow: none;
+    border-color: var(--main-color);
+}
+input{
+    background-color: #f4f4f4d2;
+}
+.icon-contact{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #f7f7f7;
+    transition: all 0.5s;
+}
+.icon-contact i{
+    transform: translatey(20px);
+    transition: all 0.5s;
+}
+.icon-contact:hover i{
+    color: white;
+}
+.icon-contact:hover{
+    background-color: black;
+}
+/* ****************************** */
+.last{
+    background-color: var(--main-color);
+    height: 100px;
+    width: 100%;
+}
